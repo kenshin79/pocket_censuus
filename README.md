@@ -1,6 +1,8 @@
 # Pocket Census
 Handy app for patient rounds and census
 
+# [Playstore Link] (https://play.google.com/store/apps/details?id=com.pocketcensus.app&pcampaignid=web_share)
+
 # Privacy Policy for Pocket Census
 Last Updated: February 22, 2026
 Pocket Census ("the App") is developed as a tool for healthcare professionals to manage patient census and clinical records. Your privacy and the security of the data you manage are our top priorities.
